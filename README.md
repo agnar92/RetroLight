@@ -21,7 +21,4 @@ Main usage on Steam deck Oled.
  - golang
  - Bubble Tea
 
-
-### References
- - MoonDeck app in reference folder.
     
